@@ -1,4 +1,4 @@
-const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
+const API_BASE_URL = process.env.REACT_APP_API_URL || 'https://attednace-managemnet-xgs1.vercel.app/';
 
 async function readApiResponse(response) {
   const responseText = await response.text();
