@@ -11,7 +11,7 @@ const app = express();
 
 // Allow deployed frontends & local dev origins
 const allowedOrigins = [
-  'https://frontend-bqe5se8xm-pooja-be2d.vercel.app',
+  'https://frontend-git-main-pooja-be2d.vercel.app/',
   'https://frontend-pi-one-2006wxfz5w.vercel.app',
   'http://localhost:3000',
   'http://localhost:5173'
